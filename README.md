@@ -35,6 +35,10 @@ No authentication, backend, or database is used, keeping the app simple and reli
 
 The goal of this project is to create a subject-based quiz application that demonstrates strong frontend fundamentals, clear logic, and thoughtful UI/UX design while remaining easy to explain and use.
 
+**🌐 Live Project**
+
+🔗 https://saranshmishra926.github.io/SCT_WD_3/
+
 **📌 Project Information**
 
 This project is developed as part of SkillCraft Technology.
