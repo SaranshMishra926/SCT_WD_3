@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Simple global tweaks for a calm, focus-friendly layout */
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+  background: radial-gradient(circle at top, #020617 0, #020617 40%, #030712 100%);
+}
+
+#app {
+  @apply min-h-screen flex items-center justify-center relative overflow-hidden;
+}
+
+/* Very soft background glow — easy on the eyes */
+body::before,
+body::after {
+  content: '';
+  position: fixed;
+  inset: -30%;
+  background:
+    radial-gradient(circle at top left, rgba(56, 189, 248, 0.18) 0, transparent 55%),
+    radial-gradient(circle at bottom right, rgba(129, 140, 248, 0.18) 0, transparent 55%);
+  z-index: -2;
+}
+
+body::after {
+  filter: blur(80px);
+  opacity: 0.7;
+}
+
+
